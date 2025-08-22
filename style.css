@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.game {
+  width: 552px;
+  text-align: center;
+  color: white;
+  margin: 10px auto;
+}
+.title {
+  background-color: #f25;
+  padding: 20px 0;
+  margin: 5px 0;
+  font-size: 30px;
+  font-weight: bold;
+}
+span {
+  color: #fa0;
+}
+.square {
+  width: 180px;
+  height: 180px;
+  background-color: #f25;
+  float: left;
+  margin: 2px;
+  font-size: 130px;
+  font-weight: 500;
+  align-items: center;
+}
+.square:hover {
+  background-color: #000;
+  cursor: pointer;
+}
